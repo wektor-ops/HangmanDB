@@ -1,0 +1,121 @@
+Idee:
+Hangman Speedrun guesser
+
+Tabellen:
+	users:
+		-id
+		-username
+		-pw
+	Records:
+		-id
+		-fk_user (id user) // Nutzer der den Rekord auf stellte
+		-fk_words (id words) // Wort welches erraten wurde
+		-time_needed
+		-date
+	Words:
+		-id
+		-word
+		-num_letters
+		-language
+
+Words Tabelle Füllung:
+	word	num_letters	language(2 Buchstaben kürzel)
+	apple		5	en
+	banana		6	en
+	cherry		6	en
+	dragonfly	9	en
+	elephant	8	en
+	flamingo	8	en
+	gorilla		7	en
+	hamburger	9	en
+	iceberg		7	en
+	jellyfish	9	en
+	kangaroo	8	en
+	lemonade	8	en
+	mountain	8	en
+	notebook	8	en
+	octopus		7	en
+	pineapple	9	en
+	rainbow		7	en
+	sunflower	9	en
+	telescope	9	en
+	umbrella	8	en
+	volcano		7	en
+	waterfall	9	en
+	xylophone	9	en
+	Yacht		5	en
+	zeppelin	8	en
+	apfel		5	de
+	birne		5	de
+	kirsche		7	de
+	schmetterling	13	de
+	Elefant		7	de
+	flamingo	8	de
+	Gorilla		7	de
+	hamburger	9	de
+	Eisberg		7	de
+	qualle		6	de
+	Känguru		7	de
+	limonade	8	de
+	berg		4	de
+	notizbuch	9	de
+	Oktopus		7	de
+	ananas		6	de
+	regenbogen	11	de
+	sonnenblume	11	de
+	fernrohr	8	de
+	regenschirm	11	de
+	vulkan		6	de
+	wasserfall	10	de
+	xylofon		7	de
+	Yacht		5	de
+	zeppelin	8	de
+	Aurora		6	en
+	blueprint	9	en
+	cactus		6	en
+	daffodil	8	en
+	Emerald		7	en
+	Galaxy		6	en
+	horizon		7	en
+	Iguana		6	en
+	Jaguar		6	en
+	kiwi		4	en
+	labyrinth	9	en
+	mandarin	8	en
+	nebula		6	en
+	orchid		6	en
+	pumpkin		7	en
+	rocket		6	en
+	tulip		5	en
+	universe	8	en
+	volcano		7	en
+	aubergine	9	de
+	birkenwald	10	de
+	cembalo		7	de
+	eichhörnchen	12	de
+	fuchs		5	de
+	gletscher	9	de
+	igel		4	de
+	jagd		4	de
+	kaktus		6	de
+	leuchtturm	10	de
+	mohnblume	9	de
+	nashorn		7	de
+	otter		5	de
+	pilz		4	de
+	rose		4	de
+	schneeflocke	12	de
+	tannenbaum	10	de
+	urlaub		6	de
+	vogel		5	de
+	wald		4	de
+
+
+Users Tabelle Füllung:
+	username	password
+	sam		pass123
+	lena		1234567
+	paul		secret1
+	nora		pwd2025
+	tom		hello123
+	
